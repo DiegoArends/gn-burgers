@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export", // genera carpeta /out con HTML estático para Render
 };
 
 export default nextConfig;
